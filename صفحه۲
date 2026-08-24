@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موسسه فرهنگی هنری رسانه ای و تبلیغات - هلدینگ بندرگستر</title>
+    <meta name="description" content="موسسه فرهنگی هنری رسانه ای و تبلیغات - خدمات تبلیغاتی و رسانه‌های متنوع">
+    <meta name="keywords" content="فرهنگی، هنری، رسانه، تبلیغات، بندرگستر">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">هلدینگ بندرگستر</div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home">خانه</a></li>
+                <li><a href="index.html#institutes">موسسات</a></li>
+                <li><a href="#contact">تماس با ما</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="institute-detail">
+        <h1>موسسه فرهنگی هنری رسانه ای و تبلیغات</h1>
+        <p class="description">موسسه متخصص در ارائه خدمات فرهنگی، هنری، رسانه‌های و تبلیغاتی برای توسعه کسب‌وکار شما</p>
+
+        <div class="content-grid">
+            <div class="section-box">
+                <h2>خدمات موسسه</h2>
+                <ul>
+                    <li>تولید محتوای تبلیغاتی</li>
+                    <li>مدیریت رسانه‌های اجتماعی</li>
+                    <li>طراحی گرافیکی و بصری</li>
+                    <li>تولید ویدیو و مالتی‌مدیا</li>
+                    <li>برنامه‌ریز
+
